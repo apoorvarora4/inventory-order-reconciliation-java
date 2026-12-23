@@ -1,0 +1,8 @@
+order_id,sku,qty,note
+ORD-1001,TXT-001,25,Standard dispatch
+ORD-1002,TXT-002,10,Batch A
+ORD-1002,TXT-002,10,Duplicate check
+ORD-1003,TXT-003,22,Insufficient stock test
+ORD-1004,TXT-999,5,Unknown SKU test
+ORD-1005,TXT-004,-4,Negative qty test
+ORD-1006,TXT-005,15,Standard dispatch
